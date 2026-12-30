@@ -1,0 +1,7 @@
+src/bin/
+src/obj/
+Einstellungen.json
+Einstellungen.json.tmp
+SpinCounter.exe
+*.log
+.vs/
